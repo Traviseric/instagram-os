@@ -1,0 +1,27 @@
+{
+  "name": "@traviseric/instagram-os",
+  "version": "1.0.0",
+  "description": "Autonomous Instagram Operating System for AI agents (Claude Code, Codex, Antigravity, OpenClaw): brand taste contracts, zero-cost niche radar, Comment-to-DM funnel validation, anti-slop readiness gates, and Meta Graph publishing with receipts.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "ig-os": "./bin/ig-os.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/instagram-os.test.mjs",
+    "ig-os": "node bin/ig-os.mjs"
+  },
+  "keywords": [
+    "instagram",
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "agent-skill",
+    "meta-graph-api",
+    "social-media-automation",
+    "comment-to-dm"
+  ]
+}
